@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+
+# Secrets
+.env
+
+# App outputs
+/data/cache/
+/data/generated/
+/data/styles/
+
+# Streamlit
+.streamlit/
